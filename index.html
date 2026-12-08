@@ -50,29 +50,27 @@
   <body class="bg-light">
     <!-- 1. CABECERA (Menú hamburguesa a la izquierda + Nombre completo) -->
     <header class="navbar bg-white shadow-sm sticky-top">
-      <div class="container" style="max-width: 500px">
-        <!-- Botón hamburguesa que abre el menú lateral (Offcanvas) -->
-        <button
-          class="btn btn-outline-dark border-0 fs-4"
-          type="button"
-          data-bs-toggle="offcanvas"
-          data-bs-target="#menuInicio"
-          aria-controls="menuInicio"
-          aria-label="Abrir menú"
-        >
-          <i class="bi bi-list" aria-hidden="true"></i>
-        </button>
+  <div class="container position-relative" style="max-width: 500px">
+    <button
+      class="btn btn-outline-dark border-0 fs-4 ms-auto"
+      type="button"
+      data-bs-toggle="offcanvas"
+      data-bs-target="#menuInicio"
+      aria-controls="menuInicio"
+      aria-label="Abrir menú"
+    >
+      <i class="bi bi-list" aria-hidden="true"></i>
+    </button>
 
-        <!-- Tu nombre completo -->
-        <h1 class="navbar-brand mb-0 fs-6 fw-bold mx-auto pe-4"></h1>
-          Aaron Martínez López
-        </h1>
-      </div>
-    </header>
+    <h1 class="position-absolute top-50 start-50 translate-middle mb-0 fs-6 fw-bold">
+      Aaron Martínez López
+    </h1>
+  </div>
+</header>
 
     <!-- MENÚ DESPLEGABLE (Opciones de tu flecha naranja: Ver CV, Descargar CV) -->
     <div
-      class="offcanvas offcanvas-start"
+      class="offcanvas offcanvas-end"
       tabindex="-1"
       id="menuInicio"
       aria-labelledby="tituloMenu"
